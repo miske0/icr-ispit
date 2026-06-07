@@ -1,0 +1,19 @@
+.card {
+  background-color: #004ce4 !important;
+  border: 1px solid #5878a3;
+}
+.card-header {
+  background-color: #0c7dce !important;
+  font-weight: bold;
+  color: #000;
+}
+
+.table {
+  background-color: #ffffff !important; 
+  color: #000 !important;               
+  border: 1px solid #d0e4ff;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: #f0f8ff !important;
+}

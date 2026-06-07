@@ -1,0 +1,13 @@
+{
+  "0": "affirm",
+  "1": "bot_challenge",
+  "2": "deny",
+  "3": "goodbye",
+  "4": "greet",
+  "5": "mood_great",
+  "6": "mood_unhappy",
+  "7": "order_toy",
+  "8": "random_toy",
+  "9": "toy_list",
+  "10": "toy_search"
+}
